@@ -1,0 +1,906 @@
+{
+  "metadata": {
+    "source": "Ukulele Foundation",
+    "tuning": "GCEA",
+    "stringMap": { "1": "A4", "2": "E4", "3": "C4", "4": "G4" },
+    "noteMap": {
+      "s1f0": { "note": "A4", "midi": 69, "freq": 440.0 },
+      "s1f1": { "note": "Bb4", "midi": 70, "freq": 466.16 },
+      "s1f2": { "note": "B4", "midi": 71, "freq": 493.88 },
+      "s1f3": { "note": "C5", "midi": 72, "freq": 523.25 },
+      "s1f4": { "note": "C#5", "midi": 73, "freq": 554.37 },
+      "s1f5": { "note": "D5", "midi": 74, "freq": 587.33 },
+      "s1f7": { "note": "E5", "midi": 76, "freq": 659.25 },
+      "s1f8": { "note": "F5", "midi": 77, "freq": 698.46 },
+      "s2f0": { "note": "E4", "midi": 64, "freq": 329.63 },
+      "s2f1": { "note": "F4", "midi": 65, "freq": 349.23 },
+      "s2f2": { "note": "F#4", "midi": 66, "freq": 369.99 },
+      "s2f3": { "note": "G4", "midi": 67, "freq": 392.0 },
+      "s2f4": { "note": "G#4", "midi": 68, "freq": 415.3 },
+      "s2f5": { "note": "A4", "midi": 69, "freq": 440.0 },
+      "s3f0": { "note": "C4", "midi": 60, "freq": 261.63 },
+      "s3f1": { "note": "C#4", "midi": 61, "freq": 277.18 },
+      "s3f2": { "note": "D4", "midi": 62, "freq": 293.66 },
+      "s3f3": { "note": "D#4", "midi": 63, "freq": 311.13 },
+      "s3f4": { "note": "E4", "midi": 64, "freq": 329.63 },
+      "s4f0": { "note": "G4", "midi": 67, "freq": 392.0 },
+      "s4f2": { "note": "A4", "midi": 69, "freq": 440.0 }
+    }
+  },
+  "chords": {
+    "C":  { "frets": [0, 0, 0, 3], "fingers": [0, 0, 0, 3], "notes": ["G4","C4","E4","C5"] },
+    "F":  { "frets": [2, 0, 1, 0], "fingers": [2, 0, 1, 0], "notes": ["A4","C4","F4","A4"] },
+    "G":  { "frets": [0, 2, 3, 2], "fingers": [0, 1, 3, 2], "notes": ["G4","D4","G4","B4"] },
+    "Am": { "frets": [2, 0, 0, 0], "fingers": [2, 0, 0, 0], "notes": ["A4","C4","E4","A4"] },
+    "Em": { "frets": [0, 4, 3, 2], "fingers": [0, 4, 3, 2], "notes": ["G4","E4","G4","B4"] },
+    "Dm": { "frets": [2, 2, 1, 0], "fingers": [3, 2, 1, 0], "notes": ["A4","D4","F4","A4"] },
+    "D":  { "frets": [2, 2, 2, 0], "fingers": [1, 2, 3, 0], "notes": ["A4","D4","F#4","A4"] },
+    "A":  { "frets": [1, 1, 0, 2], "fingers": [1, 2, 0, 3], "notes": ["G#4","C#4","E4","A4"] }
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction & Basics",
+      "description": "Meet Uku, learn ukulele anatomy, playing position, standard tuning, tablature, and basic finger exercises.",
+      "lessons": [
+        {
+          "id": "1-1",
+          "title": "Meet Uku & Ukulele Anatomy",
+          "type": "theory",
+          "content": {
+            "mascot": "Uku — the ukulele, cousin of the guitar, introduced by Portuguese migrants of Hawaii, made famous by King Kalakua.",
+            "parts": [
+              "Headstock", "Tuning pegs", "Nut", "Neck", "Frets",
+              "Fretboard", "Strings", "Body", "Sound hole", "Bridge", "Saddle"
+            ]
+          }
+        },
+        {
+          "id": "1-2",
+          "title": "Playing Position",
+          "type": "theory",
+          "content": {
+            "instructions": [
+              "Seat with ukulele on right thigh.",
+              "Apply light pressure from right forearm on right side of sound box for stability.",
+              "Right hand handles strumming and plucking."
+            ]
+          }
+        },
+        {
+          "id": "1-3",
+          "title": "Standard Tuning: GCEA",
+          "type": "theory",
+          "content": {
+            "strings": [
+              { "number": 4, "name": "G", "note": "G4", "midi": 67, "freq": 392.0 },
+              { "number": 3, "name": "C", "note": "C4", "midi": 60, "freq": 261.63 },
+              { "number": 2, "name": "E", "note": "E4", "midi": 64, "freq": 329.63 },
+              { "number": 1, "name": "A", "note": "A4", "midi": 69, "freq": 440.0 }
+            ]
+          }
+        },
+        {
+          "id": "1-4",
+          "title": "How to Read Tablature",
+          "type": "theory",
+          "content": {
+            "description": "Four horizontal lines represent the four strings. Top line = A string, bottom = G string. Numbers = fret positions, read left to right.",
+            "note": "Tab shows which notes to play but not rhythm — always listen to the song first."
+          }
+        },
+        {
+          "id": "1-5",
+          "title": "Finger Exercise 1 — Chromatic Single String",
+          "type": "exercise",
+          "practiceMinutes": 5,
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 60,
+            "description": "Ascending frets 0-3 on each string, then descending. Builds finger strength.",
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 1, "fret": 1, "note": "Bb4", "midi": 70, "duration": "quarter" },
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 2, "note": "F#4", "midi": 66, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 1, "note": "C#4", "midi": 61, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 3, "note": "D#4", "midi": 63, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 4,
+                "beats": [
+                  { "string": 4, "fret": 0, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 4, "fret": 1, "note": "G#4", "midi": 68, "duration": "quarter" },
+                  { "string": 4, "fret": 2, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 4, "fret": 3, "note": "Bb4", "midi": 70, "duration": "quarter" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-6",
+          "title": "Finger Exercise 2 — Open String Sequence",
+          "type": "exercise",
+          "practiceMinutes": 5,
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 60,
+            "description": "Play each open string in GCEA order repeatedly. Focus on clean tone.",
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 4, "fret": 0, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 4, "fret": 0, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-7",
+          "title": "Finger Exercise 3 — Spider Exercise",
+          "type": "exercise",
+          "practiceMinutes": 5,
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 60,
+            "description": "Fingers 1-2-3-4 on each string sequentially. Builds independence.",
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 4, "fret": 1, "note": "G#4", "midi": 68, "duration": "quarter" },
+                  { "string": 3, "fret": 1, "note": "C#4", "midi": 61, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 1, "fret": 1, "note": "Bb4", "midi": 70, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 4, "fret": 2, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 2, "note": "F#4", "midi": 66, "duration": "quarter" },
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 4, "fret": 3, "note": "Bb4", "midi": 70, "duration": "quarter" },
+                  { "string": 3, "fret": 3, "note": "D#4", "midi": 63, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-8",
+          "title": "Spanish Theme Song",
+          "type": "song",
+          "referenceUrl": "https://youtu.be/xaqowvLtmBs?si=e8BNRcV4TeRg-yVq",
+          "tab": null,
+          "note": "Tab available via reference video. Focus on clean note transitions."
+        }
+      ],
+      "practiceRoutine": "Practice exercises 1-3 for 5 minutes daily as warm-up. Builds finger strength and note clarity."
+    },
+    {
+      "id": 2,
+      "title": "Scale Basics",
+      "description": "Learn the C major scale — the building block of all music.",
+      "lessons": [
+        {
+          "id": "2-1",
+          "title": "What is a Scale?",
+          "type": "theory",
+          "content": {
+            "definition": "A scale is a group of notes played in a sequence. It is the building block of all music.",
+            "westernVsIndian": {
+              "western": ["Do", "Re", "Mi", "Fa", "Sol", "La", "Ti", "Do"],
+              "indian":  ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni", "Sa"],
+              "notes":   ["C",  "D",  "E",  "F",  "G",  "A",   "B",  "C"]
+            }
+          }
+        },
+        {
+          "id": "2-2",
+          "title": "C Major Scale — Exercise 1 (Ascending)",
+          "type": "exercise",
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 70,
+            "description": "C major scale ascending: C D E F G A B C",
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "half" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-3",
+          "title": "C Major Scale — Exercise 2 (Descending)",
+          "type": "exercise",
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 70,
+            "description": "C major scale descending: C B A G F E D C",
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" },
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "half" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-4",
+          "title": "Twinkle Twinkle Little Star",
+          "type": "song",
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 80,
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "half" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 4,
+                "beats": [
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "half" }
+                ]
+              },
+              {
+                "number": 5,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 6,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "half" }
+                ]
+              },
+              {
+                "number": 7,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 8,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "half" }
+                ]
+              },
+              {
+                "number": 9,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 10,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "half" }
+                ]
+              },
+              {
+                "number": 11,
+                "beats": [
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 12,
+                "beats": [
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "half" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-5",
+          "title": "Happy Birthday",
+          "type": "song",
+          "tab": {
+            "timeSignature": "3/4",
+            "bpm": 80,
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "half" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 4,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 5,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 5, "note": "D5", "midi": 74, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 6,
+                "beats": [
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "half" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 7,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 1, "fret": 7, "note": "E5", "midi": 76, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 8,
+                "beats": [
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" },
+                  { "string": 1, "fret": 2, "note": "B4", "midi": 71, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 9,
+                "beats": [
+                  { "string": 1, "fret": 8, "note": "F5", "midi": 77, "duration": "quarter" },
+                  { "string": 1, "fret": 8, "note": "F5", "midi": 77, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 10,
+                "beats": [
+                  { "string": 1, "fret": 7, "note": "E5", "midi": 76, "duration": "quarter" },
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "quarter" },
+                  { "string": 1, "fret": 5, "note": "D5", "midi": 74, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 11,
+                "beats": [
+                  { "string": 1, "fret": 3, "note": "C5", "midi": 72, "duration": "whole" }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Music Theory",
+      "description": "Seven natural notes, sharps and flats, full ukulele fretboard.",
+      "lessons": [
+        {
+          "id": "3-1",
+          "title": "Seven Natural Notes",
+          "type": "theory",
+          "content": {
+            "naturalNotes": ["C", "D", "E", "F", "G", "A", "B"],
+            "pianoVisual": "White keys = natural notes. Black keys = sharps (#) and flats (b).",
+            "sharpsAndFlats": [
+              { "name": "C#/Db", "midi": 61 },
+              { "name": "D#/Eb", "midi": 63 },
+              { "name": "F#/Gb", "midi": 66 },
+              { "name": "G#/Ab", "midi": 68 },
+              { "name": "A#/Bb", "midi": 70 }
+            ]
+          }
+        },
+        {
+          "id": "3-2",
+          "title": "Ukulele Fretboard Diagram",
+          "type": "theory",
+          "content": {
+            "fretboard": {
+              "strings": {
+                "A": ["A4","Bb4","B4","C5","C#5","D5","D#5","E5","F5","F#5","G5","G#5","A5"],
+                "E": ["E4","F4","F#4","G4","G#4","A4","Bb4","B4","C5","C#5","D5","D#5","E5"],
+                "C": ["C4","C#4","D4","D#4","E4","F4","F#4","G4","G#4","A4","Bb4","B4","C5"],
+                "G": ["G4","G#4","A4","Bb4","B4","C5","C#5","D5","D#5","E5","F5","F#5","G5"]
+              },
+              "frets": [0,1,2,3,4,5,6,7,8,9,10,11,12]
+            },
+            "activity": [
+              "True or False: There are 9 natural notes in music. (False — 7)",
+              "True or False: The C major scale is C,D,E,F,G,A,B,C. (True)",
+              "True or False: Black keys on piano are called Sharps and Flats. (True)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Beats & Rhythm",
+      "description": "Understand beat, rhythm, note values, and time signatures.",
+      "lessons": [
+        {
+          "id": "4-1",
+          "title": "Beat and Rhythm Basics",
+          "type": "theory",
+          "content": {
+            "beat": "Underlying pulse of music — what you tap your foot to.",
+            "rhythm": "Combination of long and short notes placed against a steady beat.",
+            "noteValues": [
+              { "name": "Whole Note (Semi Breve)", "beats": 4, "symbol": "𝅝" },
+              { "name": "Half Note (Minim)", "beats": 2, "symbol": "𝅗𝅥" },
+              { "name": "Quarter Note (Crotchet)", "beats": 1, "symbol": "♩" }
+            ],
+            "timeSignature": {
+              "name": "4/4",
+              "description": "Count in a 4-beat cycle: 1-2-3-4 | 1-2-3-4",
+              "barLines": {
+                "single": "Marks end of a beat cycle",
+                "double": "Marks end of music or section"
+              }
+            }
+          }
+        },
+        {
+          "id": "4-2",
+          "title": "Rhythm Activity",
+          "type": "theory",
+          "content": {
+            "trueOrFalse": [
+              { "q": "The two open string names we have learned so far are C and G.", "a": true },
+              { "q": "The 1st string from the bottom is called A.", "a": true },
+              { "q": "The note D is on the 3rd fret of the G string.", "a": false, "correction": "D is on fret 2 of C string" },
+              { "q": "A whole note lasts for three counts.", "a": false, "correction": "Whole note = 4 counts" },
+              { "q": "A half note should be played for two counts.", "a": true },
+              { "q": "A quarter note is played four times over one bar.", "a": true }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Chord Basics",
+      "description": "Play two or more notes simultaneously — major and minor chords, strumming techniques.",
+      "lessons": [
+        {
+          "id": "5-1",
+          "title": "What are Chords?",
+          "type": "theory",
+          "content": {
+            "definition": "Two or more notes played simultaneously. Major chords sound happy; minor chords sound sad.",
+            "fingerNumbering": { "1": "Index", "2": "Middle", "3": "Ring", "4": "Pinky" }
+          }
+        },
+        {
+          "id": "5-2",
+          "title": "Chord Library",
+          "type": "theory",
+          "content": {
+            "chords": ["C", "F", "G", "A", "Am", "Em", "D"],
+            "shapes": {
+              "C":  { "frets": [0,0,0,3], "description": "Ring finger on A string fret 3" },
+              "F":  { "frets": [2,0,1,0], "description": "Index on E fret 1, Middle on G fret 2" },
+              "G":  { "frets": [0,2,3,2], "description": "Index on C fret 2, Middle on A fret 2, Ring on E fret 3" },
+              "A":  { "frets": [1,1,0,2], "description": "Index bar frets 1 (G,C), Ring on A fret 2" },
+              "Am": { "frets": [2,0,0,0], "description": "Middle finger on G string fret 2" },
+              "Em": { "frets": [0,4,3,2], "description": "Index on A fret 2, Middle on E fret 3, Ring/pinky on C fret 4" },
+              "D":  { "frets": [2,2,2,0], "description": "Index/middle/ring on fret 2 of G,C,E strings" }
+            }
+          }
+        },
+        {
+          "id": "5-3",
+          "title": "Strumming Techniques",
+          "type": "exercise",
+          "content": {
+            "thumbBrushStrum": "Relax hand. Thumb brushes down across all 4 strings. Lift without touching strings. Repeat smoothly.",
+            "firstFingerStrum": "Loose fist, index finger curled out. Strum down with fingertip across all 4 strings. Lift and repeat.",
+              "strummingExercises": [
+              { "id": "strum-1", "pattern": "D D D D", "description": "4 downstrokes per bar, chord C" },
+              { "id": "strum-2", "pattern": "D - D -", "description": "Downstroke on beats 1 and 3" },
+              { "id": "strum-3", "pattern": "D D U D", "description": "Down-Down-Up-Down pattern" },
+              { "id": "strum-4", "pattern": "D DU UDU", "description": "Island strum pattern" }
+            ]
+          }
+        },
+        {
+          "id": "5-4",
+          "title": "Girls Like You",
+          "type": "song",
+          "artist": "Maroon 5",
+          "referenceUrl": "https://www.youtube.com/watch?v=aJOTlE1K90k",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 90,
+            "sections": {
+              "verse":     { "chords": ["C","G","Am","F"], "beatsEach": 4 },
+              "preChorus": { "chords": ["C","G","Am","F"], "beatsEach": 4 },
+              "chorus":    { "chords": ["C","G","Am","F"], "beatsEach": 4 }
+            },
+            "strumPattern": "D DU UDU"
+          }
+        },
+        {
+          "id": "5-5",
+          "title": "Dreams",
+          "type": "song",
+          "artist": "Fleetwood Mac",
+          "referenceUrl": "https://www.youtube.com/watch?v=mrZRURcb1cM",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 120,
+            "sections": {
+              "intro":  { "chords": ["F","G"], "beatsEach": 4 },
+              "verse":  { "chords": ["F","G"], "beatsEach": 4 },
+              "chorus": { "chords": ["Am","G","F","G"], "beatsEach": 4 }
+            },
+            "strumPattern": "D D U D"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Melody-Based Songs",
+      "description": "Apply the C major scale to full melodies. Practice with metronome at 70–90 BPM.",
+      "lessons": [
+        {
+          "id": "6-1",
+          "title": "Aura Lee",
+          "type": "song",
+          "referenceUrl": "https://www.youtube.com/watch?v=CpGvnMBvB0g",
+          "note": "Student should be able to play at least 1 melody from this chapter.",
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 75,
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 1, "fret": 0, "note": "A4", "midi": 69, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "half" }
+                ]
+              },
+              {
+                "number": 4,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 5,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 6,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "whole" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "6-2",
+          "title": "Ode to Joy",
+          "type": "song",
+          "artist": "Beethoven",
+          "referenceUrl": "https://www.youtube.com/watch?v=QQZeyxavfe0",
+          "tab": {
+            "timeSignature": "4/4",
+            "bpm": 80,
+            "measures": [
+              {
+                "number": 1,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 2,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 3,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 4,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "half" }
+                ]
+              },
+              {
+                "number": 5,
+                "beats": [
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 6,
+                "beats": [
+                  { "string": 2, "fret": 3, "note": "G4", "midi": 67, "duration": "quarter" },
+                  { "string": 2, "fret": 1, "note": "F4", "midi": 65, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 7,
+                "beats": [
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 2, "fret": 0, "note": "E4", "midi": 64, "duration": "quarter" }
+                ]
+              },
+              {
+                "number": 8,
+                "beats": [
+                  { "string": 3, "fret": 2, "note": "D4", "midi": 62, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "quarter" },
+                  { "string": 3, "fret": 0, "note": "C4", "midi": 60, "duration": "half" }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "practiceRoutine": "Practice each melody slowly at 70 BPM, then increase to 90 BPM. Sing or hum along while playing."
+    },
+    {
+      "id": 7,
+      "title": "Chord-Based Songs",
+      "description": "Chord progressions for popular songs. Play along with backing tracks.",
+      "note": "Students should learn at least 2 songs from this chapter.",
+      "lessons": [
+        {
+          "id": "7-1",
+          "title": "Knockin' on Heaven's Door",
+          "type": "song",
+          "artist": "Bob Dylan",
+          "referenceUrl": "https://www.youtube.com/watch?v=rm9coqlk8fY",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 70,
+            "sections": {
+              "verse": { "chords": ["G","D","Am","Am","G","D","C","C"], "beatsEach": 4 }
+            },
+            "strumPattern": "D DU UDU",
+            "tip": "Focus on smooth chord transitions G→D and D→Am."
+          }
+        },
+        {
+          "id": "7-2",
+          "title": "Mera Mann",
+          "type": "song",
+          "artist": "Jubin Nautiyal",
+          "referenceUrl": "https://www.youtube.com/watch?v=8kxu_snhI",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 85,
+            "sections": {
+              "intro":        { "chords": ["G","Em","C","D"], "beatsEach": 4 },
+              "verseChorus":  { "chords": ["G","Em","C","D"], "beatsEach": 4 }
+            },
+            "strumPattern": "D DU UDU"
+          }
+        },
+        {
+          "id": "7-3",
+          "title": "Let It Be",
+          "type": "song",
+          "artist": "The Beatles",
+          "referenceUrl": "https://www.youtube.com/watch?v=QDYfEBY9NM4",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 75,
+            "sections": {
+              "verse":  { "chords": ["C","G","Am","F"], "beatsEach": 4 },
+              "chorus": { "chords": ["F","C","G","Am","F","C","G","C"], "beatsEach": 2 }
+            },
+            "strumPattern": "D D U D",
+            "tip": "Chorus has faster chord changes — practice each transition separately."
+          }
+        },
+        {
+          "id": "7-4",
+          "title": "Raabta",
+          "type": "song",
+          "artist": "Pritam",
+          "referenceUrl": "https://www.youtube.com/watch?v=piUHBTXsoiY",
+          "progression": {
+            "timeSignature": "4/4",
+            "bpm": 80,
+            "sections": {
+              "verseChorus": { "chords": ["C","Am","F","G"], "beatsEach": 4 },
+              "bridge":      { "chords": ["Am","F","C","G"], "beatsEach": 4 }
+            },
+            "strumPattern": "D DU UDU"
+          }
+        }
+      ],
+      "practiceRoutine": "Play along with backing tracks on YouTube. Focus on staying on tempo rather than perfect chord shape initially."
+    }
+  ]
+}
